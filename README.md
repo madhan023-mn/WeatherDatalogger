@@ -1,4 +1,4 @@
-Mini Project: Weather Data Logger System
+##Mini Project: Weather Data Logger System
 Objective
 Build a Python application that retrieves weather information from a Weather API and stores the weather details in a MySQL database using PDBC.
 This project combines:
